@@ -1,0 +1,12 @@
+import json
+
+#abrir archivo json 
+with open("myfile.json", "r") as json_file:   #aqui llamamos a el archivo json 
+    # SE UTILZIA JSON LOAD PARA CARGAR EL ARCHIO EN N OBJETO LLAMADO OURJSON
+    ourjson = json.load(json_file)
+#imprimir el valor del token y el tiempo restante
+# se declara que la llave se llama token y expire_in
+print("informacion de token:")
+print("-" * 20)     
+print(f"Valor del token: {ourjson['token']}")
+print(f"Tiempo restante para caducar: {ourjson['expires_in']} segundos")
